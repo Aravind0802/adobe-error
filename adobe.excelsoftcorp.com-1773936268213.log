@@ -1,0 +1,952 @@
+ Angular is running in development mode.
+ 👉 Sending start message to worker...
+ Watcher started
+ State change: Object undefined
+ Process started. isProcessStarting set to true.
+ Service ready
+ Resolved ready: Object
+ setup
+ setup
+ start
+ Waiting for ssd model to load..
+ ChatContainer "componentWillLoad": [registryKey: '18830']
+ chat _initialize()
+ ChatList: render():
+ componentWillLoad
+ initializeFromChat
+ componentWillLoad
+ initializeFromChat
+ ServiceInitiator 'open' event: [session: Object]
+ ServiceInitiator 'open' event: [session: Object]
+proc-monit/api/Snapshot/03a7e6ff-6d24-4c27-8b42-690f78be202e/a63e5fe0-c676-4ae6-b114-a329ea20a66a:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error getting snapshot 
+ ServiceInitiator 'open' event: [session: Object]
+ ServiceInitiator 'open' event: [session: Object]
+proc-monit/api/Snapshot/03a7e6ff-6d24-4c27-8b42-690f78be202e/a63e5fe0-c676-4ae6-b114-a329ea20a66a:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error getting snapshot 
+proc-monit/api/Snapshot/03a7e6ff-6d24-4c27-8b42-690f78be202e/1afb7d30-9354-4a55-b185-ddc2e0df0092:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error getting snapshot 
+proc-monit/api/Snapshot/03a7e6ff-6d24-4c27-8b42-690f78be202e/1afb7d30-9354-4a55-b185-ddc2e0df0092:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ Error getting snapshot 
+ Waiting for ssd model to load..
+ model loaded....
+ Worker message received: Object
+ ✅ Model is preloaded in Worker
+ Process stopped. isProcessStarting set to false.
+ Component destroyed, watchers stopped
+ ERROR 
+handleError @ chunk-JY5WGI4R.js:7504
+ ID card details fetched from backend: Array(1)
+ detachService
+ ChatContainer "disconnectedCallback": [registryKey: '18830']
+ ERROR 
+handleError @ chunk-JY5WGI4R.js:7504
+ [Violation] Permissions policy violation: unload is not allowed in this document.
+customScheduleGlobal @ polyfills.js:1037
+ Caught ConfigurationError: issues: [undefined]
+configureOnce @ main.js:263231
+ Watcher started
+ Audit log skipped: missing or invalid identifiers Object
+insertAuditLogs @ main.js:266134
+ Service ready
+ Service ready Object
+ Disconnected: the disconnection was initiated by the client, you need to reconnect manually
+(anonymous) @ chunk-QBNFLWWF.js:19075
+ setup
+ setup
+ Accommodation values updated: Array(0)
+ COMPLETE RESPONSE Object
+ Audit log skipped: missing or invalid identifiers Object
+insertAuditLogs @ main.js:266134
+ Audit log skipped: missing or invalid identifiers Object
+insertAuditLogs @ main.js:266134
+ Audit log skipped: missing or invalid identifiers Object
+insertAuditLogs @ main.js:266134
+ ChatContainer "componentWillLoad": [registryKey: '18830']
+ chat _initialize()
+ ChatList: render():
+ componentWillLoad
+ initializeFromChat
+ ChatList: render():
+ componentWillLoad
+ initializeFromChat
+Worker.js:2 Uncaught 
+analysis.js:19 Uncaught 
+81de6b3d-5b1d-414a-98a3-532bbeac1211:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ **permission** changed to: 'granted'
+app-2.5.4.js:3 Uncaught 
+darkmode.js:2 Uncaught 
+ Image Base64 bound successfully: /9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQ...
+ Primary Worker: PoseNet model loaded.
+ isSafari : false
+ Primary Worker: COCO-SSD model loaded.
+ I0319 16:02:07.765000 1819728 gl_context.cc:359] GL version: 3.0 (OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))), renderer: WebKit WebGL
+ Graph successfully started running.
+ Primary Worker: MediaPipe Face Landmarker loaded.
+ Audit log insert failed Object
+error @ main.js:266155
+ GET TEST WARNING SUMMARY RESPONSE 1
+ Allow attribute will take precedence over 'allowfullscreen'.
+setAttribute @ main.js:68571
+ Audit log insert failed Object
+error @ main.js:266155
+take/?launch_token=.eJwFwckRwCAIAMBeeIcZbqGWTB4q2n8J2X0hpzLXMVzejSYROA9tVDFlo-aaDA8MbgrPHmt5VqmojlM…:1 Access to script at 'https://caveon-public.s3.us-west-2.amazonaws.com/observer.js' from origin 'https://scorpion.caveon.com' has been blocked by CORS policy: Permission was denied for this request to access the `local` address space.
+observer.js:1  Failed to load resource: net::ERR_FAILED
+take/?launch_token=.eJwFwckRwCAIAMBeeIcZbqGWTB4q2n8J2X0hpzLXMVzejSYROA9tVDFlo-aaDA8MbgrPHmt5VqmojlM…:1 Access to image at 'https://sei-prod.s3.amazonaws.com/organizations/98b9a82a-b13c-4ebf-b76e-9bef07af0aef/logo-scorpion-black.png' from origin 'https://scorpion.caveon.com' has been blocked by CORS policy: Permission was denied for this request to access the `local` address space.
+logo-scorpion-black.png:1  Failed to load resource: net::ERR_FAILED
+take/?launch_token=.eJwFwckRwCAIAMBeeIcZbqGWTB4q2n8J2X0hpzLXMVzejSYROA9tVDFlo-aaDA8MbgrPHmt5VqmojlM…:1 Access to fetch at 'https://s3.us-west-2.amazonaws.com/sei-prod/speedtest.txt?ts=1773936135192' from origin 'https://scorpion.caveon.com' has been blocked by CORS policy: Permission was denied for this request to access the `local` address space.
+s3.us-west-2.amazonaws.com/sei-prod/speedtest.txt?ts=1773936135192:1  Failed to load resource: net::ERR_FAILED
+app.ac64f7732d5294c7cb3a.js:443 Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'text')
+    at t.value (app.ac64f7732d5294c7cb3a.js:443:175373)
+    at app.ac64f7732d5294c7cb3a.js:443:174460
+analysis.js:93 Uncaught TypeError: Cannot read properties of undefined (reading 'offsetWidth')
+    at eval (analysis.js:93:44)
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+vision_wasm_internal.js:9 INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+put_char @ vision_wasm_internal.js:9
+chat-container_2.entry.js:471 detachService
+chat-container_2.entry.js:75 ChatContainer "disconnectedCallback": [registryKey: '18830']
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2464 Accommodation values updated: Array(0)
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2504 API success: Object
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:967 Error saving process tracker: Object
+error @ test-container.component.ts:967
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2233 Audit log insert failed Object
+error @ test-container.component.ts:2233
+test-container.component.ts:2504 API success: Object
+take/?launch_token=.eJwFwckRwCAIAMBeeIcZbqGWTB4q2n8J2X0hpzLXMVzejSYROA9tVDFlo-aaDA8MbgrPHmt5VqmojlM…:1 Access to internal resource at 'https://caveon-public.s3.amazonaws.com/favicons/manifest.json' from origin 'https://scorpion.caveon.com' has been blocked by CORS policy: Permission was denied for this request to access the `local` address space.
+test-container.component.ts:2464 Accommodation values updated: []
+test-container.component.ts:2233 Audit log insert failed {error: SyntaxError: Unexpected token 'S', "S001" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at …, text: 'S001'}
+error @ test-container.component.ts:2233
+error @ Subscriber.js:99
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+init @ throwError.js:5
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:14
+OperatorSubscriber._error @ OperatorSubscriber.js:19
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+onLoad @ http.mjs:2305
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+insertAuditLogs @ test-container.component.ts:2228
+next @ test-container.component.ts:1981
+next @ Subscriber.js:87
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+(anonymous) @ map.js:7
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ filter.js:6
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerComplete @ mergeInternals.js:24
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerSubscriber @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+onLoad @ http.mjs:2293
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+getTestStatusPeriodically @ test-container.component.ts:1979
+(anonymous) @ test-container.component.ts:1168
+timer @ zone.js:1809
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+ZoneTask.invoke @ zone.js:472
+data.args.<computed> @ zone.js:1778
+test-container.component.ts:2233 Audit log insert failed {error: SyntaxError: Unexpected token 'S', "S001" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at …, text: 'S001'}
+error @ test-container.component.ts:2233
+error @ Subscriber.js:99
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+init @ throwError.js:5
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:14
+OperatorSubscriber._error @ OperatorSubscriber.js:19
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+onLoad @ http.mjs:2305
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+insertAuditLogs @ test-container.component.ts:2228
+next @ test-container.component.ts:2037
+next @ Subscriber.js:87
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+(anonymous) @ map.js:7
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ filter.js:6
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerComplete @ mergeInternals.js:24
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerSubscriber @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+onLoad @ http.mjs:2293
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+getTestStatusPeriodically @ test-container.component.ts:1979
+(anonymous) @ test-container.component.ts:1168
+timer @ zone.js:1809
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+ZoneTask.invoke @ zone.js:472
+data.args.<computed> @ zone.js:1778
+test-container.component.ts:2504 API success: {status: 200, data: {…}}
+test-container.component.ts:2233 Audit log insert failed {error: SyntaxError: Unexpected token 'S', "S001" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at …, text: 'S001'}
+error @ test-container.component.ts:2233
+error @ Subscriber.js:99
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+init @ throwError.js:5
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:14
+OperatorSubscriber._error @ OperatorSubscriber.js:19
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+onLoad @ http.mjs:2305
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+insertAuditLogs @ test-container.component.ts:2228
+next @ test-container.component.ts:1981
+next @ Subscriber.js:87
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+(anonymous) @ map.js:7
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ filter.js:6
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerComplete @ mergeInternals.js:24
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerSubscriber @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+onLoad @ http.mjs:2293
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+getTestStatusPeriodically @ test-container.component.ts:1979
+(anonymous) @ test-container.component.ts:1168
+timer @ zone.js:1809
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+ZoneTask.invoke @ zone.js:472
+data.args.<computed> @ zone.js:1778
+test-container.component.ts:2233 Audit log insert failed {error: SyntaxError: Unexpected token 'S', "S001" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at …, text: 'S001'}
+error @ test-container.component.ts:2233
+error @ Subscriber.js:99
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+init @ throwError.js:5
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:14
+OperatorSubscriber._error @ OperatorSubscriber.js:19
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+_error @ Subscriber.js:60
+error @ Subscriber.js:37
+onLoad @ http.mjs:2305
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+insertAuditLogs @ test-container.component.ts:2228
+next @ test-container.component.ts:2037
+next @ Subscriber.js:87
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+_next @ Subscriber.js:56
+next @ Subscriber.js:29
+(anonymous) @ map.js:7
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ filter.js:6
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerComplete @ mergeInternals.js:24
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+innerFrom.subscribe.innerSubscriber @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+onLoad @ http.mjs:2293
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+invokeTask @ zone.js:1138
+globalCallback @ zone.js:1181
+globalZoneAwareCallback @ zone.js:1202
+Zone - XMLHttpRequest.addEventListener:load
+onScheduleTask @ core.mjs:6711
+scheduleTask @ zone.js:382
+onScheduleTask @ zone.js:271
+scheduleTask @ zone.js:382
+scheduleTask @ zone.js:205
+scheduleEventTask @ zone.js:231
+(anonymous) @ zone.js:1499
+(anonymous) @ http.mjs:2380
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+source.subscribe.isComplete @ switchMap.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ switchMap.js:10
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ finalize.js:5
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+doInnerSub @ mergeInternals.js:19
+outerNext @ mergeInternals.js:14
+OperatorSubscriber._next @ OperatorSubscriber.js:12
+next @ Subscriber.js:29
+(anonymous) @ innerFrom.js:51
+_trySubscribe @ Observable.js:33
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+mergeInternals @ mergeInternals.js:47
+(anonymous) @ mergeMap.js:12
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ filter.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ map.js:6
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+(anonymous) @ catchError.js:9
+(anonymous) @ lift.js:10
+(anonymous) @ Observable.js:27
+errorContext @ errorContext.js:24
+subscribe @ Observable.js:22
+getTestStatusPeriodically @ test-container.component.ts:1979
+(anonymous) @ test-container.component.ts:1168
+timer @ zone.js:1809
+invokeTask @ zone.js:402
+(anonymous) @ core.mjs:6717
+onInvokeTask @ core.mjs:6717
+invokeTask @ zone.js:401
+onInvokeTask @ core.mjs:7037
+invokeTask @ zone.js:401
+runTask @ zone.js:159
+invokeTask @ zone.js:483
+ZoneTask.invoke @ zone.js:472
+data.args.<computed> @ zone.js:1778
+test-container.component.ts:2504 API success: {status: 200, data: {…}}
